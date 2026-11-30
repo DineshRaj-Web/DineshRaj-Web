@@ -347,13 +347,10 @@ I build web applications, APIs and integrations, from the interface to the datab
 
 #### 01 · Shopify OTP Application
 
-A Shopify app that verifies shoppers with one-time codes sent by SMS or WhatsApp, for offer popups and passwordless login. Published as **Zoketo: Popups & OTP Login**.
+A Shopify app that verifies shoppers with one‑time codes sent by SMS or WhatsApp, enabling pop‑up dialogs and password‑less login.
 
 **My role:** I developed the complete application.<br />
 **Used in project:** React Router 7 · Remix · Prisma ORM · PostgreSQL · Shopify Polaris · Shopify Admin API
-
-<a href="https://www.zoketoapps.com/"><img src="https://img.shields.io/badge/Product_site-06B6D4?style=flat-square&logo=shopify&logoColor=F8FAFC" alt="Product site" /></a>
-<a href="https://apps.shopify.com/zoketo-otp-login-with-phone"><img src="https://img.shields.io/badge/Shopify_App_Store-8B5CF6?style=flat-square&logo=shopify&logoColor=F8FAFC" alt="Shopify App Store listing" /></a>
 <img src="https://img.shields.io/badge/Source-private-111827?style=flat-square" alt="Source code is private" />
 
 <details>
